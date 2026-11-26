@@ -1,0 +1,11 @@
+# Data: download from Kaggle, never commit
+data/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# macOS
+.DS_Store
